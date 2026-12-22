@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Branch,Account_Type,Account_Balance,Monthly_Average_Balance,Account_Status,Last_Transaction_Date
+CUST1001,Arun Rao,Trichy Main,Savings,13084.07,11750.84,Active,2026-11-10
+CUST1002,Ravi Iyer,Salem Main,Savings,16176.79,13810.83,Dormant,2026-02-26
+CUST1003,Suresh Rao,Bengaluru Main,Savings,24503.93,19269.82,Active,2026-10-12
+CUST1004,Arun N,Coimbatore Main,Savings,18993.58,17102.5,Active,2026-12-05
+CUST1005,Karthik Kumar,Coimbatore Main,Savings,35942.39,31663.39,Active,2026-11-16
+CUST1006,Divya M,Trichy Main,Savings,18134.72,18625.53,Active,2026-11-16
+CUST1007,Anitha Rao,T Nagar,Current,59435.74,64027.28,Active,2026-10-26
+CUST1008,Anitha Rao,Salem Main,Savings,25572.92,25087.72,Active,2026-11-09
+CUST1009,Divya R,Coimbatore Main,Savings,16743.58,12888.61,Active,2026-10-22
+CUST1010,Vijay Iyer,Chennai Main,Savings,47208.53,39568.13,Active,2026-10-13
+CUST1011,Divya Sharma,Chennai Main,Savings,38277.98,41544.14,Active,2026-11-21
+CUST1012,Priya M,Salem Main,Savings,28989.19,21901.15,Active,2026-10-16
+CUST1013,Anitha N,Chennai Main,Savings,21679.24,19137.18,Active,2026-12-08
+CUST1014,Suresh Rao,T Nagar,Current,163851.67,179745.58,Active,2026-10-13
+CUST1015,Divya Iyer,T Nagar,Savings,4140.13,4555.24,Inactive,2026-09-18
+CUST1016,Suresh R,Chennai Main,Savings,34166.01,30219.2,Active,2026-10-18
+CUST1017,Arun B,T Nagar,Savings,132203.63,130479.53,Active,2026-11-21
+CUST1018,Vijay Kumar,Trichy Main,Current,3653.97,3298.43,Dormant,2025-07-02
+CUST1019,Vijay Rao,Chennai Main,Savings,6252.92,6386.63,Active,2026-12-11
+CUST1020,Karthik N,Trichy Main,Savings,37597.1,27544.86,Active,2026-11-16
+CUST1021,Priya Rao,Salem Main,Current,343289.26,266963.31,Active,2026-10-14
+CUST1022,Anitha Sharma,Adyar,Savings,47352.19,45727.04,Active,2026-12-17
+CUST1023,Arun M,Chennai Main,Current,33823.73,27499.4,Inactive,2026-09-09
+CUST1024,Suresh M,Coimbatore Main,Savings,32092.9,31657.11,Active,2026-12-14
+CUST1025,Ravi Rao,Chennai Main,Savings,25228.93,21709.22,Active,2026-11-26
+CUST1026,Anitha R,Adyar,Savings,16025.23,17221.65,Active,2026-11-21
+CUST1027,Meena Iyer,Bengaluru Main,Current,58373.55,61158.19,Active,2026-11-04
+CUST1028,Suresh Kumar,Bengaluru Main,Savings,36998.18,33932.33,Active,2026-12-01
+CUST1029,Divya R,Trichy Main,Savings,16282.81,16757.58,Active,2026-12-09
+CUST1030,Anitha N,T Nagar,Savings,15751.02,13049.01,Active,2026-12-08
+CUST1031,Lakshmi N,Madurai Main,Savings,9835.89,9026.43,Active,2026-10-11
+CUST1032,Meena M,Madurai Main,Savings,43569.66,34811.85,Active,2026-10-10
+CUST1033,Suresh Sharma,Adyar,Savings,49688.3,52885.96,Active,2026-12-04
+CUST1034,Lakshmi Sharma,Madurai Main,Current,95805.7,100521.93,Active,2026-12-06
+CUST1035,Arun Iyer,Chennai Main,Savings,70997.14,76737.96,Active,2026-12-16
+CUST1036,Anitha R,T Nagar,Savings,33680.94,36071.98,Active,2026-10-10
+CUST1037,Suresh R,Coimbatore Main,Savings,43617.31,48146.47,Active,2026-10-29
+CUST1038,Ravi Iyer,Chennai Main,Savings,40467.8,32832.92,Active,2026-10-24
+CUST1039,Meena R,Chennai Main,Savings,28917.17,31598.65,Active,2026-11-29
+CUST1040,Divya N,Salem Main,Savings,19906.5,18881.02,Active,2026-11-02
+CUST1041,Lakshmi Iyer,Bengaluru Main,Savings,205259.38,182475.19,Active,2026-12-16
+CUST1042,Priya Rao,Coimbatore Main,Savings,21286.78,20097.9,Active,2026-10-31
+CUST1043,Ravi N,Salem Main,Savings,17747.57,15210.39,Active,2026-11-07
+CUST1044,Arun Sharma,Bengaluru Main,Savings,45202.53,37763.15,Active,2026-11-26
+CUST1045,Anitha Rao,Chennai Main,Savings,38718.63,31614.76,Active,2026-10-28
+CUST1046,Suresh Rao,Adyar,Savings,9470.41,7130.95,Active,2026-11-02
+CUST1047,Vijay Iyer,Adyar,Savings,81168.01,74563.04,Active,2026-11-18
+CUST1048,Vijay Sharma,Chennai Main,Savings,28852.0,31018.92,Active,2026-12-06
+CUST1049,Karthik N,Trichy Main,Current,26758.71,26011.09,Active,2026-12-19
+CUST1050,Ravi R,Adyar,Savings,85859.41,79711.04,Active,2026-10-11
+CUST1051,Vijay R,Adyar,Savings,53200.56,47424.96,Active,2026-11-29
+CUST1052,Vijay Kumar,Chennai Main,Savings,10669.44,9663.96,Active,2026-11-28
+CUST1053,Anitha Rao,Chennai Main,Savings,141577.91,113787.71,Active,2026-10-30
+CUST1054,Anitha N,Salem Main,Savings,54719.63,57410.43,Active,2026-12-01
+CUST1055,Suresh N,Chennai Main,Savings,30987.32,24769.81,Active,2026-11-22
+CUST1056,Karthik Rao,T Nagar,Savings,120775.17,121578.22,Active,2026-10-28
+CUST1057,Divya Iyer,T Nagar,Current,22505.61,23045.61,Inactive,2026-08-05
+CUST1058,Divya B,Coimbatore Main,Savings,17831.91,16939.38,Active,2026-11-01
+CUST1059,Arun R,Coimbatore Main,Savings,51255.23,54595.56,Active,2026-12-20
+CUST1060,Karthik Kumar,Coimbatore Main,Savings,11762.5,9838.39,Inactive,2026-08-20
+CUST1061,Suresh N,Chennai Main,Current,2886.85,3096.57,Dormant,2025-12-30
+CUST1062,Ravi Iyer,T Nagar,Savings,29456.53,29803.06,Active,2026-11-03
+CUST1063,Vijay B,Salem Main,Savings,2307.29,2398.43,Inactive,2026-09-21
+CUST1064,Arun Rao,Madurai Main,Savings,19818.51,19537.72,Inactive,2026-09-20
+CUST1065,Divya N,Madurai Main,Savings,37219.9,39398.65,Active,2026-10-24
+CUST1066,Divya B,Madurai Main,Current,48816.38,54539.59,Active,2026-10-31
+CUST1067,Arun B,Trichy Main,Savings,95035.86,84398.03,Active,2026-10-21
+CUST1068,Anitha Sharma,Chennai Main,Savings,20548.68,21485.01,Active,2026-11-30
+CUST1069,Ravi Kumar,Adyar,Savings,54751.58,55727.9,Active,2026-10-07
+CUST1070,Meena Iyer,Coimbatore Main,Savings,22306.27,20101.25,Active,2026-11-30
+CUST1071,Lakshmi R,T Nagar,Current,85653.1,93428.65,Active,2026-11-02
+CUST1072,Karthik Iyer,Salem Main,Savings,58472.45,51325.38,Active,2026-12-08
+CUST1073,Lakshmi Rao,Adyar,Savings,21095.77,19960.53,Active,2026-10-13
+CUST1074,Arun R,Trichy Main,Current,198139.61,151057.07,Active,2026-11-26
+CUST1075,Vijay Kumar,Salem Main,Current,29911.16,24237.31,Active,2026-10-21
+CUST1076,Vijay Sharma,Coimbatore Main,Savings,40151.05,42410.69,Active,2026-11-26
+CUST1077,Lakshmi Sharma,Salem Main,Savings,68476.35,60164.77,Active,2026-10-22
+CUST1078,Suresh N,Coimbatore Main,Savings,54777.34,48074.44,Active,2026-11-16
+CUST1079,Priya B,Salem Main,Savings,20287.23,16602.91,Dormant,2026-05-31
+CUST1080,Divya Rao,T Nagar,Savings,3785.0,3469.5,Inactive,2026-09-17
+CUST1081,Lakshmi N,Coimbatore Main,Savings,7426.66,7741.01,Inactive,2026-07-27
+CUST1082,Suresh Iyer,Coimbatore Main,Current,84723.12,91337.09,Active,2026-12-06
+CUST1083,Suresh Rao,Chennai Main,Current,26454.74,19789.36,Active,2026-11-30
+CUST1084,Meena R,Adyar,Current,159296.72,151320.46,Active,2026-11-10
+CUST1085,Meena Kumar,Salem Main,Current,24017.32,21781.53,Active,2026-12-02
+CUST1086,Priya Kumar,Madurai Main,Savings,12170.23,11752.95,Inactive,2026-09-23
+CUST1087,Anitha N,Chennai Main,Savings,42679.9,38365.4,Active,2026-11-04
+CUST1088,Ravi Iyer,T Nagar,Savings,51310.05,45125.03,Active,2026-10-30
+CUST1089,Anitha R,Chennai Main,Savings,20559.31,18683.32,Active,2026-10-27
+CUST1090,Lakshmi B,Chennai Main,Savings,6709.76,6393.06,Active,2026-10-11
+CUST1091,Lakshmi R,Bengaluru Main,Savings,18726.38,17235.63,Active,2026-12-11
+CUST1092,Suresh N,Adyar,Savings,12345.4,11220.21,Active,2026-11-18
+CUST1093,Suresh Iyer,T Nagar,Savings,1705.03,1785.4,Inactive,2026-09-12
+CUST1094,Priya Iyer,Coimbatore Main,Savings,39416.24,40135.95,Active,2026-10-14
+CUST1095,Karthik Sharma,Chennai Main,Savings,43162.81,36971.17,Active,2026-11-10
+CUST1096,Ravi N,T Nagar,Savings,24036.55,25003.56,Active,2026-12-13
+CUST1097,Ravi Sharma,Madurai Main,Savings,26985.62,28644.16,Active,2026-10-30
+CUST1098,Lakshmi Kumar,Madurai Main,Current,192206.03,150189.19,Active,2026-12-17
+CUST1099,Meena Kumar,Bengaluru Main,Current,74554.06,71055.46,Active,2026-11-30
+CUST1100,Meena M,Madurai Main,Savings,49074.26,40934.06,Active,2026-10-27
+CUST1101,Meena M,Adyar,Savings,1741.72,1769.01,Inactive,2026-08-14
+CUST1102,Suresh N,Trichy Main,Savings,9453.34,7709.33,Active,2026-10-24
+CUST1103,Suresh Sharma,Salem Main,Current,11744.48,11610.14,Active,2026-11-08
+CUST1104,Anitha M,Madurai Main,Current,59964.99,49294.21,Active,2026-10-18
+CUST1105,Karthik Rao,Bengaluru Main,Savings,32794.7,30317.31,Active,2026-11-08
+CUST1106,Karthik N,Trichy Main,Savings,10475.45,11517.32,Active,2026-12-16
+CUST1107,Anitha Iyer,Salem Main,Savings,3296.14,2875.96,Dormant,2026-05-28
+CUST1108,Anitha Sharma,Chennai Main,Savings,5001.0,5352.55,Active,2026-10-23
+CUST1109,Arun Kumar,Trichy Main,Current,32229.31,35928.52,Active,2026-12-18
+CUST1110,Suresh M,Adyar,Savings,44186.49,47276.91,Active,2026-11-22
+CUST1111,Priya Iyer,Coimbatore Main,Savings,43434.09,34154.24,Active,2026-12-19
+CUST1112,Anitha R,Madurai Main,Savings,11723.8,12284.94,Active,2026-11-28
+CUST1113,Anitha Sharma,Bengaluru Main,Savings,35763.42,26209.57,Active,2026-11-06
+CUST1114,Vijay B,Bengaluru Main,Current,203066.11,178154.11,Active,2026-12-08
+CUST1115,Divya R,T Nagar,Current,160848.68,171833.58,Active,2026-11-16
+CUST1116,Suresh Rao,Trichy Main,Savings,28825.25,28695.56,Active,2026-10-07
+CUST1117,Arun Rao,Trichy Main,Savings,20998.79,19593.89,Active,2026-12-15
+CUST1118,Suresh N,T Nagar,Current,42282.25,37003.13,Active,2026-12-16
+CUST1119,Ravi Iyer,Chennai Main,Savings,9113.07,9522.42,Dormant,2026-03-15
+CUST1120,Meena N,Chennai Main,Current,139795.2,140329.69,Active,2026-10-19
+CUST1121,Priya B,Trichy Main,Savings,34964.65,31725.6,Active,2026-11-20
+CUST1122,Arun N,Adyar,Savings,62689.51,67516.21,Active,2026-11-03
+CUST1123,Ravi Kumar,Bengaluru Main,Current,84108.5,68294.35,Active,2026-12-18
+CUST1124,Anitha Iyer,Adyar,Savings,60899.81,47998.59,Active,2026-10-26
+CUST1125,Anitha Kumar,Bengaluru Main,Savings,65525.81,64026.68,Active,2026-12-15
+CUST1126,Priya Iyer,Adyar,Savings,15774.54,17490.77,Active,2026-10-28
+CUST1127,Priya Sharma,Trichy Main,Savings,6721.57,5504.31,Active,2026-12-09
+CUST1128,Ravi R,Chennai Main,Savings,116072.34,95164.01,Active,2026-10-17
+CUST1129,Ravi Kumar,Coimbatore Main,Savings,38877.07,30160.81,Active,2026-11-28
+CUST1130,Priya B,Trichy Main,Current,15081.72,16050.35,Active,2026-12-07
+CUST1131,Anitha R,Bengaluru Main,Current,39021.63,31629.33,Active,2026-11-25
+CUST1132,Karthik M,Trichy Main,Savings,21570.45,19872.24,Inactive,2026-10-06
+CUST1133,Lakshmi B,Chennai Main,Savings,20226.48,22579.81,Active,2026-12-08
+CUST1134,Suresh Sharma,Adyar,Savings,102821.48,74530.8,Active,2026-11-06
+CUST1135,Ravi B,Chennai Main,Current,1208.5,1139.13,Dormant,2026-03-04
+CUST1136,Karthik Kumar,Chennai Main,Savings,37409.45,34600.58,Active,2026-11-24
+CUST1137,Priya M,Madurai Main,Savings,43559.66,45431.81,Active,2026-10-21
+CUST1138,Suresh Iyer,Madurai Main,Savings,10928.27,9421.4,Inactive,2026-09-24
+CUST1139,Suresh Rao,Trichy Main,Savings,37004.39,32716.93,Active,2026-11-21
+CUST1140,Arun Kumar,Salem Main,Savings,47380.99,37297.14,Active,2026-12-07
+CUST1141,Karthik Iyer,Trichy Main,Savings,25076.14,25485.54,Active,2026-11-14
+CUST1142,Ravi Iyer,Trichy Main,Current,81598.27,84363.11,Active,2026-11-26
+CUST1143,Suresh M,Chennai Main,Current,85148.96,65961.95,Active,2026-12-17
+CUST1144,Priya B,T Nagar,Current,94310.07,82746.04,Active,2026-12-15
+CUST1145,Divya Iyer,Madurai Main,Savings,60274.16,64925.03,Active,2026-10-18
+CUST1146,Vijay Sharma,Salem Main,Savings,50104.89,36129.78,Active,2026-12-16
+CUST1147,Lakshmi Sharma,Chennai Main,Savings,32454.18,27245.4,Active,2026-10-23
+CUST1148,Divya B,Coimbatore Main,Current,35643.79,33577.05,Active,2026-10-13
+CUST1149,Vijay Iyer,Madurai Main,Savings,8312.4,7095.78,Inactive,2026-08-19
+CUST1150,Karthik Kumar,Chennai Main,Current,92366.76,76555.24,Active,2026-11-27
+CUST1151,Meena Rao,Adyar,Savings,203932.94,184358.44,Active,2026-10-23
+CUST1152,Arun M,Salem Main,Current,46742.82,37048.79,Active,2026-10-08
+CUST1153,Divya R,Madurai Main,Savings,44754.43,41704.42,Active,2026-12-11
+CUST1154,Meena B,T Nagar,Savings,77512.37,77719.98,Active,2026-10-09
+CUST1155,Meena Kumar,Salem Main,Savings,14876.78,14134.7,Inactive,2026-06-29
+CUST1156,Ravi N,T Nagar,Savings,22667.03,17164.47,Active,2026-12-10
+CUST1157,Priya Sharma,Salem Main,Savings,41170.44,43548.59,Active,2026-12-16
+CUST1158,Karthik N,T Nagar,Savings,15851.43,12522.49,Active,2026-10-28
+CUST1159,Anitha N,Coimbatore Main,Savings,23183.68,23784.71,Active,2026-12-15
+CUST1160,Lakshmi Rao,Adyar,Savings,38622.64,33378.69,Active,2026-11-05
+CUST1161,Meena Kumar,T Nagar,Savings,64174.32,66298.78,Active,2026-12-16
+CUST1162,Ravi M,Salem Main,Savings,40996.03,32899.69,Active,2026-10-30
+CUST1163,Lakshmi R,Chennai Main,Current,254271.81,202060.87,Active,2026-12-03
+CUST1164,Karthik Kumar,Chennai Main,Savings,28833.11,26492.16,Active,2026-12-13
+CUST1165,Priya B,T Nagar,Savings,2264.31,1660.13,Inactive,2026-09-30
+CUST1166,Divya Sharma,Madurai Main,Current,111806.59,90576.64,Active,2026-12-06
+CUST1167,Meena Rao,Trichy Main,Current,38812.3,39185.09,Active,2026-11-10
+CUST1168,Suresh Rao,Bengaluru Main,Savings,17324.48,18276.52,Active,2026-12-15
+CUST1169,Lakshmi Sharma,T Nagar,Current,31396.57,23620.08,Active,2026-10-21
+CUST1170,Karthik M,Adyar,Savings,5336.24,5724.88,Inactive,2026-08-04
+CUST1171,Ravi Sharma,Chennai Main,Savings,34830.83,36189.47,Active,2026-11-28
+CUST1172,Ravi B,Coimbatore Main,Savings,29614.45,31624.49,Active,2026-10-08
+CUST1173,Lakshmi Sharma,Bengaluru Main,Savings,58207.45,58170.86,Active,2026-11-01
+CUST1174,Lakshmi M,Madurai Main,Savings,15218.51,15061.17,Active,2026-10-31
+CUST1175,Priya R,Coimbatore Main,Savings,12528.53,11652.0,Active,2026-12-07
+CUST1176,Divya Kumar,Adyar,Savings,4704.7,4615.85,Inactive,2026-07-24
+CUST1177,Karthik Iyer,Salem Main,Savings,41466.97,45101.3,Active,2026-11-09
+CUST1178,Lakshmi M,Coimbatore Main,Savings,15708.61,11941.82,Active,2026-10-08
+CUST1179,Priya M,Chennai Main,Savings,12623.71,10683.52,Inactive,2026-08-17
+CUST1180,Arun N,Adyar,Savings,20064.19,15027.72,Active,2026-10-31
+CUST1181,Vijay M,Chennai Main,Savings,14011.58,15383.62,Active,2026-11-25
+CUST1182,Karthik M,T Nagar,Savings,94464.99,84839.59,Active,2026-12-17
+CUST1183,Priya B,Chennai Main,Savings,53551.99,53023.85,Active,2026-12-11
+CUST1184,Suresh Sharma,Adyar,Savings,52273.48,55224.21,Active,2026-10-16
+CUST1185,Arun Rao,Madurai Main,Savings,90231.12,100734.03,Active,2026-10-26
+CUST1186,Meena N,T Nagar,Current,1112384.85,872902.83,Active,2026-11-23
+CUST1187,Suresh Sharma,Adyar,Savings,7311.16,7602.18,Active,2026-10-29
+CUST1188,Vijay Kumar,Bengaluru Main,Current,38121.83,40979.79,Active,2026-12-20
+CUST1189,Anitha N,Trichy Main,Savings,18513.42,13691.6,Active,2026-12-18
+CUST1190,Meena Sharma,Coimbatore Main,Savings,15165.88,15494.01,Active,2026-11-12
+CUST1191,Arun M,T Nagar,Savings,12507.13,10779.77,Active,2026-11-04
+CUST1192,Lakshmi R,Salem Main,Savings,3053.26,2990.48,Inactive,2026-06-30
+CUST1193,Arun Kumar,T Nagar,Current,105692.61,97831.12,Active,2026-10-25
+CUST1194,Arun Rao,T Nagar,Current,80750.01,66529.68,Active,2026-12-01
+CUST1195,Vijay R,Salem Main,Current,121415.91,93986.67,Active,2026-10-20
+CUST1196,Anitha R,Coimbatore Main,Savings,48125.58,36901.68,Active,2026-11-14
+CUST1197,Meena B,Trichy Main,Savings,52185.28,39730.17,Active,2026-10-20
+CUST1198,Anitha Rao,Coimbatore Main,Savings,22756.42,22190.15,Active,2026-12-07
+CUST1199,Arun R,Madurai Main,Savings,32384.99,27869.37,Dormant,2026-06-14
+CUST1200,Karthik Sharma,T Nagar,Savings,6418.17,5177.24,Active,2026-12-16
+CUST1201,Lakshmi Rao,T Nagar,Savings,4658.55,4643.43,Inactive,2026-06-24
+CUST1202,Meena M,T Nagar,Savings,1630.09,1621.52,Dormant,2026-05-25
+CUST1203,Suresh B,Chennai Main,Current,49266.3,46096.87,Active,2026-10-11
+CUST1204,Suresh R,Salem Main,Savings,172695.84,188926.34,Active,2026-10-27
+CUST1205,Lakshmi Kumar,T Nagar,Savings,49843.1,43571.13,Active,2026-12-10
+CUST1206,Priya R,Coimbatore Main,Savings,1966.82,2073.71,Dormant,2025-08-08
+CUST1207,Karthik R,Trichy Main,Savings,13369.44,10027.83,Active,2026-12-10
+CUST1208,Arun N,Trichy Main,Savings,32250.37,32764.2,Active,2026-12-10
+CUST1209,Lakshmi Kumar,Adyar,Savings,4663.1,5201.12,Inactive,2026-08-07
+CUST1210,Karthik B,Adyar,Savings,26815.6,28388.05,Active,2026-11-29
+CUST1211,Lakshmi N,Bengaluru Main,Savings,31633.16,30110.53,Active,2026-11-29
+CUST1212,Anitha B,Madurai Main,Current,62668.13,60832.36,Active,2026-12-06
+CUST1213,Suresh R,Trichy Main,Savings,2235.67,1925.62,Dormant,2025-11-11
+CUST1214,Vijay Rao,Salem Main,Savings,5420.47,5375.99,Inactive,2026-10-04
+CUST1215,Arun N,Trichy Main,Savings,52264.51,53736.18,Active,2026-12-02
+CUST1216,Arun N,Chennai Main,Savings,78333.28,87677.77,Active,2026-11-09
+CUST1217,Vijay R,Coimbatore Main,Savings,24338.25,22317.81,Active,2026-11-14
+CUST1218,Suresh Kumar,Chennai Main,Savings,21210.83,15791.92,Active,2026-10-29
+CUST1219,Divya M,Madurai Main,Savings,45342.83,43453.99,Active,2026-12-04
+CUST1220,Arun Iyer,Bengaluru Main,Savings,52534.12,40325.7,Active,2026-11-02
+CUST1221,Lakshmi Sharma,Coimbatore Main,Savings,21610.39,17675.27,Active,2026-10-25
+CUST1222,Priya Iyer,Adyar,Savings,61195.84,52108.99,Active,2026-11-21
+CUST1223,Divya N,Chennai Main,Current,194970.99,197390.96,Active,2026-12-01
+CUST1224,Meena M,Bengaluru Main,Savings,93707.5,74359.08,Active,2026-11-09
+CUST1225,Divya Sharma,Chennai Main,Savings,141714.93,111430.62,Active,2026-11-07
+CUST1226,Lakshmi M,Chennai Main,Current,33755.7,24911.22,Active,2026-12-13
+CUST1227,Suresh Kumar,T Nagar,Savings,31628.49,33820.22,Active,2026-11-08
+CUST1228,Divya B,Chennai Main,Savings,7986.44,7965.69,Inactive,2026-09-20
+CUST1229,Priya N,Adyar,Current,41489.69,30535.52,Active,2026-11-08
+CUST1230,Vijay Kumar,Coimbatore Main,Savings,8842.03,6466.33,Active,2026-10-12
+CUST1231,Anitha R,T Nagar,Savings,9975.78,9411.85,Inactive,2026-08-11
+CUST1232,Anitha Iyer,Chennai Main,Savings,33627.33,28012.03,Active,2026-10-24
+CUST1233,Arun M,Chennai Main,Savings,15915.73,15258.26,Active,2026-11-27
+CUST1234,Priya B,Adyar,Savings,12274.64,10971.58,Active,2026-10-12
+CUST1235,Priya M,Chennai Main,Savings,10393.64,11322.05,Inactive,2026-07-13
+CUST1236,Anitha Rao,Madurai Main,Savings,51143.45,42711.1,Active,2026-10-13
+CUST1237,Suresh Iyer,T Nagar,Savings,61990.2,61473.09,Inactive,2026-07-21
+CUST1238,Ravi Rao,T Nagar,Savings,47208.04,35010.51,Active,2026-11-02
+CUST1239,Vijay Kumar,Adyar,Savings,12507.36,13787.42,Active,2026-11-11
+CUST1240,Ravi Kumar,Adyar,Savings,10468.53,11644.18,Active,2026-10-12
+CUST1241,Karthik Rao,Chennai Main,Current,345824.94,351230.13,Active,2026-10-18
+CUST1242,Karthik Rao,Chennai Main,Savings,14257.55,12918.55,Active,2026-11-19
+CUST1243,Suresh R,Salem Main,Savings,12869.91,10398.85,Active,2026-12-14
+CUST1244,Meena B,Chennai Main,Savings,5919.12,6185.52,Dormant,2026-06-22
+CUST1245,Anitha B,Coimbatore Main,Savings,14514.01,14725.07,Active,2026-12-03
+CUST1246,Lakshmi Rao,Adyar,Savings,24119.42,19507.34,Active,2026-12-16
+CUST1247,Anitha B,T Nagar,Savings,88873.51,80029.36,Active,2026-12-05
+CUST1248,Karthik Iyer,Adyar,Savings,15754.88,14260.05,Active,2026-12-12
+CUST1249,Priya Sharma,Trichy Main,Current,20455.58,21489.9,Active,2026-10-08
+CUST1250,Lakshmi Iyer,Salem Main,Current,188238.29,187021.87,Active,2026-12-13
+CUST1251,Priya N,T Nagar,Savings,47498.45,46418.67,Active,2026-11-03
+CUST1252,Lakshmi Rao,T Nagar,Savings,18445.19,18075.01,Active,2026-11-24
+CUST1253,Karthik Iyer,T Nagar,Savings,547.91,453.77,Inactive,2026-09-18
+CUST1254,Divya R,Adyar,Savings,29836.9,25918.85,Active,2026-10-29
+CUST1255,Karthik R,Madurai Main,Savings,84189.15,62153.9,Active,2026-10-09
+CUST1256,Lakshmi N,T Nagar,Current,28717.07,29715.75,Active,2026-10-22
+CUST1257,Vijay Rao,T Nagar,Savings,29090.24,25983.38,Active,2026-10-08
+CUST1258,Lakshmi Kumar,Bengaluru Main,Current,19241.89,17227.17,Dormant,2025-11-17
+CUST1259,Vijay Kumar,Chennai Main,Savings,13536.26,11074.59,Inactive,2026-07-28
+CUST1260,Suresh B,Adyar,Current,23444.46,18843.98,Inactive,2026-09-21
+CUST1261,Meena R,Madurai Main,Savings,78582.04,75055.97,Active,2026-10-18
+CUST1262,Priya Rao,Chennai Main,Savings,49925.43,40590.43,Active,2026-10-25
+CUST1263,Meena Sharma,Chennai Main,Savings,4143.53,3089.76,Active,2026-12-01
+CUST1264,Lakshmi R,Chennai Main,Current,36477.82,37462.83,Active,2026-11-24
+CUST1265,Lakshmi M,Salem Main,Savings,35153.32,30604.05,Active,2026-11-05
+CUST1266,Divya R,Chennai Main,Current,63880.48,55709.8,Active,2026-12-20
+CUST1267,Priya Sharma,Chennai Main,Savings,4039.76,3605.6,Dormant,2025-08-25
+CUST1268,Divya R,Chennai Main,Current,137040.14,143346.44,Active,2026-11-29
+CUST1269,Suresh Kumar,Chennai Main,Savings,26052.43,22101.18,Active,2026-12-15
+CUST1270,Divya Kumar,Madurai Main,Savings,6506.87,6657.92,Active,2026-11-26
+CUST1271,Anitha Kumar,T Nagar,Current,49875.88,54654.88,Active,2026-10-19
+CUST1272,Priya R,Coimbatore Main,Savings,44529.76,43832.75,Active,2026-11-30
+CUST1273,Vijay Kumar,Coimbatore Main,Savings,12371.12,11043.36,Active,2026-11-10
+CUST1274,Suresh B,Salem Main,Savings,4389.19,4473.09,Inactive,2026-07-13
+CUST1275,Divya N,Chennai Main,Savings,34816.16,31444.53,Active,2026-12-18
+CUST1276,Vijay Iyer,Salem Main,Savings,2311.81,2047.73,Active,2026-10-25
+CUST1277,Vijay Sharma,Coimbatore Main,Savings,10547.3,9810.18,Active,2026-11-29
+CUST1278,Lakshmi B,Chennai Main,Savings,155322.8,131572.23,Active,2026-10-29
+CUST1279,Anitha M,Trichy Main,Current,45742.77,34842.27,Active,2026-12-06
+CUST1280,Anitha Rao,Salem Main,Savings,5787.63,5127.5,Active,2026-12-10
+CUST1281,Divya Kumar,T Nagar,Savings,89318.18,68734.16,Active,2026-10-22
+CUST1282,Suresh R,Salem Main,Savings,31613.9,27952.27,Active,2026-10-21
+CUST1283,Vijay R,Adyar,Savings,79953.41,75377.96,Active,2026-10-08
+CUST1284,Karthik R,Coimbatore Main,Savings,39553.71,43203.9,Active,2026-10-31
+CUST1285,Ravi B,Bengaluru Main,Current,118851.63,87295.21,Active,2026-11-16
+CUST1286,Lakshmi Iyer,Adyar,Current,108538.34,105128.43,Active,2026-12-06
+CUST1287,Karthik Kumar,Trichy Main,Savings,56549.13,51069.18,Active,2026-11-28
+CUST1288,Arun Sharma,T Nagar,Savings,216601.79,157708.73,Active,2026-11-02
+CUST1289,Lakshmi B,Trichy Main,Savings,71350.2,58494.27,Active,2026-11-25
+CUST1290,Vijay Kumar,Coimbatore Main,Savings,8157.65,6260.13,Active,2026-11-14
+CUST1291,Arun Rao,T Nagar,Savings,45691.26,36859.95,Active,2026-12-08
+CUST1292,Priya Kumar,Adyar,Savings,82475.67,68440.63,Active,2026-11-18
+CUST1293,Suresh M,T Nagar,Savings,86881.09,76500.76,Active,2026-12-03
+CUST1294,Ravi Kumar,Chennai Main,Savings,21750.36,20262.98,Active,2026-12-12
+CUST1295,Vijay Rao,Chennai Main,Savings,6441.48,4640.42,Inactive,2026-09-23
+CUST1296,Vijay M,T Nagar,Savings,278351.46,218435.68,Active,2026-11-12
+CUST1297,Karthik M,Chennai Main,Savings,16522.83,12514.83,Active,2026-11-23
+CUST1298,Meena Rao,Chennai Main,Savings,20306.77,19085.71,Active,2026-12-13
+CUST1299,Divya Rao,Madurai Main,Savings,24095.94,20520.82,Active,2026-11-12
+CUST1300,Ravi N,Madurai Main,Savings,20605.46,19355.93,Active,2026-12-08
+CUST1301,Ravi Rao,Trichy Main,Savings,14668.86,11863.14,Active,2026-12-19
+CUST1302,Anitha R,T Nagar,Savings,2986.11,2178.94,Active,2026-12-11
+CUST1303,Vijay B,Salem Main,Savings,21601.23,23686.76,Active,2026-11-17
+CUST1304,Meena B,Coimbatore Main,Savings,42785.49,32659.16,Active,2026-10-10
+CUST1305,Lakshmi Rao,Chennai Main,Current,48119.33,37087.66,Active,2026-12-02
+CUST1306,Vijay Iyer,Chennai Main,Current,483405.98,376388.95,Active,2026-11-29
+CUST1307,Anitha Iyer,Madurai Main,Savings,31614.45,35171.41,Active,2026-12-02
+CUST1308,Ravi N,Chennai Main,Savings,93655.15,90570.53,Active,2026-11-24
+CUST1309,Karthik Sharma,Coimbatore Main,Savings,39034.74,37634.02,Active,2026-10-28
+CUST1310,Arun R,Bengaluru Main,Current,168566.72,187897.83,Active,2026-11-26
+CUST1311,Suresh Iyer,Chennai Main,Savings,39630.54,29935.94,Active,2026-11-01
+CUST1312,Priya Iyer,Chennai Main,Current,282192.69,313177.55,Active,2026-10-14
+CUST1313,Ravi R,Bengaluru Main,Savings,32779.17,26275.96,Active,2026-10-11
+CUST1314,Meena Sharma,Coimbatore Main,Savings,47653.08,46186.73,Active,2026-11-08
+CUST1315,Divya Sharma,Chennai Main,Savings,42675.62,37897.38,Active,2026-10-28
+CUST1316,Anitha Sharma,Salem Main,Savings,24463.99,21371.27,Active,2026-10-13
+CUST1317,Suresh Iyer,Salem Main,Savings,44100.88,48180.09,Active,2026-10-22
+CUST1318,Priya N,Coimbatore Main,Savings,208820.08,162815.16,Active,2026-11-28
+CUST1319,Karthik Sharma,Madurai Main,Savings,24838.81,27790.35,Active,2026-12-11
+CUST1320,Anitha M,T Nagar,Current,114518.5,99820.05,Active,2026-12-12
+CUST1321,Ravi M,Chennai Main,Savings,15677.29,15356.06,Inactive,2026-07-06
+CUST1322,Vijay Iyer,Coimbatore Main,Savings,31569.89,34953.0,Active,2026-11-09
+CUST1323,Anitha Sharma,T Nagar,Savings,4122.11,3062.89,Active,2026-11-28
+CUST1324,Suresh B,Madurai Main,Current,125601.27,136798.09,Active,2026-11-25
+CUST1325,Lakshmi Rao,Salem Main,Savings,4738.36,4487.82,Active,2026-11-29
+CUST1326,Suresh N,Chennai Main,Current,310655.66,311202.03,Active,2026-10-21
+CUST1327,Karthik Rao,Coimbatore Main,Savings,36100.17,28146.35,Active,2026-11-05
+CUST1328,Divya B,T Nagar,Savings,73110.18,68237.75,Active,2026-10-16
+CUST1329,Anitha N,Salem Main,Savings,2105.45,2083.14,Inactive,2026-09-05
+CUST1330,Arun Sharma,T Nagar,Savings,39012.65,35208.87,Active,2026-11-15
+CUST1331,Priya N,Coimbatore Main,Savings,30376.88,23754.54,Active,2026-12-11
+CUST1332,Arun R,Coimbatore Main,Savings,4020.1,3287.03,Dormant,2025-06-29
+CUST1333,Divya N,Adyar,Savings,328509.33,348797.12,Active,2026-11-12
+CUST1334,Divya Rao,Madurai Main,Current,169871.79,124649.95,Active,2026-11-09
+CUST1335,Lakshmi R,Madurai Main,Current,208360.22,209098.82,Active,2026-11-19
+CUST1336,Lakshmi B,Coimbatore Main,Current,171397.39,191923.26,Active,2026-11-30
+CUST1337,Ravi Kumar,Trichy Main,Savings,109923.82,79474.17,Active,2026-10-10
+CUST1338,Ravi N,Bengaluru Main,Savings,26593.95,20860.78,Active,2026-11-14
+CUST1339,Divya Kumar,Adyar,Current,10915.91,10803.01,Active,2026-10-31
+CUST1340,Divya M,Coimbatore Main,Savings,26627.55,19810.8,Active,2026-12-18
+CUST1341,Anitha R,Chennai Main,Savings,62316.12,59568.98,Active,2026-11-30
+CUST1342,Lakshmi M,Trichy Main,Current,30597.99,30402.16,Active,2026-10-21
+CUST1343,Priya Rao,Coimbatore Main,Savings,26905.58,25701.79,Active,2026-12-14
+CUST1344,Suresh B,Adyar,Savings,1728.67,1497.16,Inactive,2026-09-26
+CUST1345,Suresh Rao,Chennai Main,Current,156683.66,156513.33,Active,2026-10-21
+CUST1346,Lakshmi Rao,Salem Main,Savings,54383.14,52083.7,Active,2026-11-27
+CUST1347,Lakshmi M,Adyar,Savings,53016.64,42575.27,Active,2026-11-30
+CUST1348,Arun Sharma,Madurai Main,Savings,30282.89,28625.03,Active,2026-11-08
+CUST1349,Anitha B,Chennai Main,Savings,36972.25,39662.46,Active,2026-12-06
+CUST1350,Arun Kumar,Bengaluru Main,Savings,11413.97,11262.54,Active,2026-12-17
+CUST1351,Divya B,Chennai Main,Current,9632.33,8753.06,Active,2026-12-20
+CUST1352,Priya R,Chennai Main,Current,14980.61,12713.05,Inactive,2026-09-28
+CUST1353,Priya B,Salem Main,Savings,87367.17,65905.82,Active,2026-12-09
+CUST1354,Arun B,Salem Main,Savings,118852.14,97203.32,Active,2026-10-29
+CUST1355,Suresh Iyer,T Nagar,Current,341635.13,247506.01,Active,2026-11-28
+CUST1356,Ravi B,Adyar,Savings,1550.86,1728.67,Dormant,2026-05-28
+CUST1357,Anitha Rao,Trichy Main,Savings,47017.92,38037.16,Active,2026-12-19
+CUST1358,Lakshmi Rao,Salem Main,Savings,268906.49,281262.84,Active,2026-11-15
+CUST1359,Divya Iyer,Adyar,Savings,109983.36,86607.27,Active,2026-10-18
+CUST1360,Karthik B,Coimbatore Main,Savings,80941.96,67460.3,Active,2026-11-25
+CUST1361,Priya M,Trichy Main,Savings,22479.98,19946.73,Active,2026-12-16
+CUST1362,Vijay Kumar,Trichy Main,Savings,3455.96,2936.74,Dormant,2026-03-31
+CUST1363,Anitha Kumar,Trichy Main,Savings,803.74,835.36,Dormant,2025-12-21
+CUST1364,Anitha Kumar,Coimbatore Main,Savings,28351.6,31274.01,Active,2026-12-06
+CUST1365,Suresh N,Chennai Main,Savings,121051.97,129539.87,Active,2026-10-08
+CUST1366,Anitha Iyer,Salem Main,Savings,23121.25,18067.66,Active,2026-10-24
+CUST1367,Lakshmi Rao,Salem Main,Savings,304.45,313.79,Inactive,2026-08-31
+CUST1368,Karthik N,Trichy Main,Savings,17254.55,13444.38,Active,2026-10-10
+CUST1369,Anitha Sharma,Chennai Main,Savings,32410.46,35176.77,Active,2026-11-26
+CUST1370,Anitha M,T Nagar,Savings,29036.27,26921.02,Active,2026-12-10
+CUST1371,Vijay Rao,Trichy Main,Savings,24769.09,21166.49,Active,2026-10-11
+CUST1372,Ravi Sharma,Chennai Main,Current,162888.88,127511.08,Active,2026-10-10
+CUST1373,Anitha Sharma,Bengaluru Main,Savings,799.81,579.64,Dormant,2026-02-28
+CUST1374,Divya Sharma,Adyar,Current,35353.43,28960.78,Dormant,2025-11-15
+CUST1375,Meena R,Madurai Main,Current,5264.76,5715.47,Inactive,2026-09-18
+CUST1376,Lakshmi R,Salem Main,Savings,81196.74,84355.69,Active,2026-11-02
+CUST1377,Arun M,Adyar,Savings,30084.16,33330.77,Active,2026-10-30
+CUST1378,Divya Iyer,T Nagar,Current,11934.6,9073.93,Active,2026-10-28
+CUST1379,Anitha Iyer,Coimbatore Main,Savings,56958.28,54501.75,Active,2026-11-08
+CUST1380,Priya N,Coimbatore Main,Savings,7624.3,6273.73,Active,2026-10-29
+CUST1381,Priya B,Adyar,Savings,40638.83,38085.76,Active,2026-11-09
+CUST1382,Lakshmi M,Coimbatore Main,Savings,14700.78,12468.94,Active,2026-10-20
+CUST1383,Meena Rao,Bengaluru Main,Savings,11662.53,9719.39,Active,2026-12-07
+CUST1384,Ravi Iyer,Adyar,Current,50523.08,47973.59,Active,2026-11-14
+CUST1385,Priya Iyer,Chennai Main,Current,64593.39,51243.7,Active,2026-11-19
+CUST1386,Ravi M,Adyar,Savings,18077.49,16408.09,Active,2026-11-10
+CUST1387,Arun N,Adyar,Savings,51554.66,50540.32,Active,2026-12-10
+CUST1388,Vijay M,Chennai Main,Savings,21393.47,16500.2,Active,2026-11-26
+CUST1389,Suresh Kumar,Chennai Main,Current,195083.18,213077.21,Active,2026-10-10
+CUST1390,Karthik Rao,Madurai Main,Savings,39695.66,36610.91,Active,2026-12-13
+CUST1391,Vijay N,T Nagar,Current,39629.17,41523.89,Active,2026-11-03
+CUST1392,Priya Kumar,Bengaluru Main,Current,33770.98,33148.32,Active,2026-11-01
+CUST1393,Suresh B,T Nagar,Savings,7705.03,7735.85,Active,2026-11-15
+CUST1394,Arun N,Chennai Main,Savings,40019.54,40277.76,Active,2026-12-18
+CUST1395,Divya Kumar,Trichy Main,Current,54893.04,58737.75,Active,2026-12-18
+CUST1396,Arun Iyer,Salem Main,Savings,4161.51,4017.7,Active,2026-11-30
+CUST1397,Anitha Rao,T Nagar,Savings,19823.88,16479.33,Active,2026-12-13
+CUST1398,Suresh Sharma,T Nagar,Current,32663.64,24817.96,Active,2026-12-13
+CUST1399,Lakshmi Iyer,Chennai Main,Savings,119291.57,114818.17,Active,2026-12-08
+CUST1400,Meena Iyer,Coimbatore Main,Savings,7351.34,5488.08,Active,2026-12-06
+CUST1401,Arun Sharma,Adyar,Savings,9180.64,7496.15,Active,2026-10-19
+CUST1402,Divya M,T Nagar,Savings,80295.93,59762.89,Active,2026-11-03
+CUST1403,Anitha Rao,Chennai Main,Current,278988.27,262124.83,Active,2026-12-18
+CUST1404,Divya Kumar,Adyar,Savings,16593.47,13011.52,Active,2026-11-03
+CUST1405,Meena M,Bengaluru Main,Savings,18264.73,17610.18,Active,2026-12-10
+CUST1406,Arun M,Madurai Main,Savings,52775.38,54693.56,Active,2026-11-19
+CUST1407,Ravi Sharma,Coimbatore Main,Current,8427.5,8838.36,Active,2026-12-18
+CUST1408,Anitha Rao,Chennai Main,Savings,6425.21,5421.7,Active,2026-12-14
+CUST1409,Arun Kumar,T Nagar,Current,58882.74,55325.15,Active,2026-12-11
+CUST1410,Ravi M,T Nagar,Savings,8187.1,7738.48,Inactive,2026-08-22
+CUST1411,Arun N,Trichy Main,Current,84616.96,76929.92,Active,2026-11-16
+CUST1412,Priya N,Salem Main,Current,225731.11,221678.23,Active,2026-11-24
+CUST1413,Ravi Kumar,Salem Main,Current,243313.93,195632.88,Inactive,2026-08-02
+CUST1414,Ravi M,Bengaluru Main,Current,75660.02,84111.04,Active,2026-10-27
+CUST1415,Vijay Kumar,Bengaluru Main,Savings,147082.21,111669.51,Active,2026-10-27
+CUST1416,Karthik R,Bengaluru Main,Current,18104.41,19040.2,Active,2026-11-07
+CUST1417,Suresh R,Chennai Main,Savings,74865.16,71693.75,Active,2026-11-10
+CUST1418,Vijay Rao,Chennai Main,Savings,13153.35,10758.68,Active,2026-11-14
+CUST1419,Vijay R,T Nagar,Current,84740.49,86288.7,Active,2026-12-03
+CUST1420,Arun M,Coimbatore Main,Current,12492.97,9417.11,Dormant,2025-12-25
+CUST1421,Karthik N,Chennai Main,Savings,13553.0,13956.43,Active,2026-12-20
+CUST1422,Lakshmi Kumar,Salem Main,Savings,39535.42,37795.63,Active,2026-10-09
+CUST1423,Arun Kumar,Coimbatore Main,Savings,72853.69,55682.08,Active,2026-11-23
+CUST1424,Priya Kumar,Coimbatore Main,Savings,27993.41,21045.51,Active,2026-10-25
+CUST1425,Vijay B,Chennai Main,Savings,33176.47,33851.1,Active,2026-10-10
+CUST1426,Lakshmi Rao,T Nagar,Savings,50792.19,42521.92,Active,2026-11-13
+CUST1427,Lakshmi R,Chennai Main,Savings,13685.94,14722.25,Active,2026-10-17
+CUST1428,Karthik Rao,Salem Main,Savings,58614.57,60069.92,Active,2026-11-15
+CUST1429,Karthik Kumar,Coimbatore Main,Savings,62720.37,62674.97,Active,2026-12-11
+CUST1430,Ravi Rao,Trichy Main,Savings,285809.95,237634.52,Active,2026-12-19
+CUST1431,Lakshmi M,T Nagar,Current,53782.37,53974.79,Active,2026-12-10
+CUST1432,Priya Rao,Adyar,Savings,21176.14,23278.06,Active,2026-10-11
+CUST1433,Vijay N,Adyar,Savings,60091.34,45466.55,Active,2026-11-15
+CUST1434,Vijay Rao,Trichy Main,Savings,62707.64,53330.66,Active,2026-11-27
+CUST1435,Suresh Kumar,Trichy Main,Savings,19834.46,16142.65,Active,2026-11-17
+CUST1436,Suresh R,T Nagar,Current,52417.48,45985.86,Active,2026-12-01
+CUST1437,Priya Kumar,Bengaluru Main,Savings,49511.55,50349.93,Active,2026-10-16
+CUST1438,Ravi B,Chennai Main,Savings,15468.38,14071.54,Active,2026-10-07
+CUST1439,Divya N,Salem Main,Current,52051.7,49360.22,Active,2026-12-14
+CUST1440,Divya N,Chennai Main,Current,83709.95,70790.32,Active,2026-10-28
+CUST1441,Arun Rao,T Nagar,Savings,72878.42,56591.24,Active,2026-11-25
+CUST1442,Suresh R,Salem Main,Savings,18696.49,15457.76,Active,2026-12-17
+CUST1443,Vijay N,Chennai Main,Savings,6528.77,6945.78,Active,2026-10-12
+CUST1444,Arun R,Adyar,Savings,6129.65,5890.39,Active,2026-12-16
+CUST1445,Arun Sharma,Adyar,Savings,10716.06,9335.78,Active,2026-12-05
+CUST1446,Arun N,T Nagar,Savings,1109.05,1148.93,Inactive,2026-10-04
+CUST1447,Divya M,Madurai Main,Current,24848.78,18531.8,Active,2026-11-15
+CUST1448,Anitha B,Salem Main,Savings,2340.09,1922.52,Inactive,2026-08-05
+CUST1449,Divya Kumar,Salem Main,Savings,21494.84,17454.7,Active,2026-11-26
+CUST1450,Arun B,T Nagar,Savings,18973.17,21138.88,Inactive,2026-09-29
+CUST1451,Arun Kumar,Coimbatore Main,Current,17940.37,17984.13,Dormant,2026-05-12
+CUST1452,Karthik M,T Nagar,Savings,21628.18,20916.92,Active,2026-10-11
+CUST1453,Suresh N,T Nagar,Current,104962.58,75782.35,Active,2026-10-21
+CUST1454,Suresh R,Chennai Main,Current,28214.57,22394.58,Dormant,2025-07-12
+CUST1455,Meena Kumar,Bengaluru Main,Savings,9609.85,9362.07,Inactive,2026-08-12
+CUST1456,Anitha R,Salem Main,Savings,6691.19,5833.97,Dormant,2025-12-03
+CUST1457,Meena M,Trichy Main,Savings,24635.45,26845.55,Active,2026-10-23
+CUST1458,Divya Iyer,Coimbatore Main,Savings,146392.69,150182.75,Active,2026-11-04
+CUST1459,Divya Rao,Coimbatore Main,Current,33283.71,29920.51,Active,2026-11-18
+CUST1460,Karthik N,Coimbatore Main,Savings,37602.44,38347.19,Active,2026-11-29
+CUST1461,Vijay B,Coimbatore Main,Savings,30319.58,33659.64,Active,2026-11-14
+CUST1462,Suresh R,Adyar,Savings,28702.71,25958.51,Active,2026-12-16
+CUST1463,Karthik M,Chennai Main,Savings,28362.59,27710.54,Active,2026-12-06
+CUST1464,Divya Sharma,Chennai Main,Savings,34236.21,37230.71,Active,2026-10-26
+CUST1465,Suresh B,Bengaluru Main,Savings,64264.65,52662.94,Active,2026-10-16
+CUST1466,Divya N,Adyar,Savings,100818.36,108341.75,Active,2026-12-13
+CUST1467,Karthik N,Bengaluru Main,Savings,31197.31,23679.32,Active,2026-12-13
+CUST1468,Suresh M,Chennai Main,Savings,62506.05,61217.13,Active,2026-12-14
+CUST1469,Priya R,Coimbatore Main,Savings,17214.34,17784.74,Active,2026-10-22
+CUST1470,Suresh B,T Nagar,Savings,59937.77,57890.44,Active,2026-11-27
+CUST1471,Ravi Iyer,T Nagar,Current,37276.12,34227.45,Active,2026-11-26
+CUST1472,Lakshmi Iyer,Chennai Main,Savings,10650.41,10298.3,Dormant,2026-06-19
+CUST1473,Priya Kumar,Chennai Main,Savings,28176.08,21996.09,Active,2026-10-09
+CUST1474,Lakshmi R,Salem Main,Savings,4848.08,3908.66,Active,2026-11-18
+CUST1475,Lakshmi Sharma,T Nagar,Savings,19616.73,16241.86,Active,2026-10-22
+CUST1476,Arun Sharma,Coimbatore Main,Savings,89062.52,85420.91,Active,2026-10-28
+CUST1477,Ravi Iyer,Adyar,Savings,50016.85,44853.13,Active,2026-12-10
+CUST1478,Anitha B,Adyar,Current,22933.92,18755.14,Inactive,2026-07-14
+CUST1479,Suresh N,Coimbatore Main,Savings,47182.83,50633.01,Active,2026-11-09
+CUST1480,Lakshmi Iyer,Chennai Main,Savings,87997.74,76520.08,Active,2026-11-05
+CUST1481,Priya Iyer,Bengaluru Main,Savings,68289.42,61352.08,Active,2026-12-05
+CUST1482,Vijay R,Trichy Main,Savings,113942.06,100711.16,Active,2026-10-18
+CUST1483,Lakshmi B,Trichy Main,Savings,42403.1,33616.21,Active,2026-10-12
+CUST1484,Ravi Sharma,Adyar,Savings,67472.17,68325.75,Active,2026-11-20
+CUST1485,Lakshmi Kumar,Chennai Main,Savings,24075.31,21652.93,Active,2026-12-14
+CUST1486,Karthik Iyer,Bengaluru Main,Savings,1686.82,1225.48,Inactive,2026-07-09
+CUST1487,Suresh Iyer,T Nagar,Current,94409.26,104379.4,Active,2026-10-15
+CUST1488,Priya R,Chennai Main,Savings,61954.06,64822.87,Active,2026-11-13
+CUST1489,Arun B,T Nagar,Current,12818.68,12939.48,Dormant,2025-11-21
+CUST1490,Meena B,Trichy Main,Savings,31550.21,33684.16,Active,2026-12-04
+CUST1491,Divya N,Madurai Main,Savings,105936.48,114699.85,Active,2026-12-15
+CUST1492,Divya N,Trichy Main,Current,130284.8,111392.97,Active,2026-10-11
+CUST1493,Divya N,Trichy Main,Savings,7297.21,7037.31,Active,2026-11-14
+CUST1494,Ravi Sharma,T Nagar,Current,62662.46,60376.73,Active,2026-11-30
+CUST1495,Karthik Rao,Bengaluru Main,Savings,142194.3,117583.29,Active,2026-10-30
+CUST1496,Meena B,Adyar,Savings,26063.02,21079.27,Active,2026-12-19
+CUST1497,Priya Iyer,Madurai Main,Current,13898.63,10640.28,Active,2026-12-15
+CUST1498,Divya N,Chennai Main,Savings,156231.09,153688.53,Active,2026-12-02
+CUST1499,Divya Sharma,Bengaluru Main,Savings,55828.16,57635.18,Active,2026-11-17
+CUST1500,Lakshmi B,T Nagar,Savings,29451.17,30169.22,Active,2026-11-23
